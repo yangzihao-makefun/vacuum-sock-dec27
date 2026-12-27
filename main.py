@@ -138,3 +138,9 @@ os.makedirs("/output", exist_ok=True)
 with open("/output/entry.png", "wb") as fh:
     fh.write(png)
 print("wrote", len(png), "bytes")
+
+# Revision note: after the first render the sock read too small
+# against the vacuum, so its cuff band and toe cap carry the
+# strongest red in the scene to balance the lidar eye opposite.
+# The lint tumbleweed sits dead centre on purpose: it is the
+# only thing allowed to cross the line between the duelists.
